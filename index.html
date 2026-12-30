@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SICODI | Despacho de arquitectura, construcción y diseño de interiores en México</title>
 <meta name="description" content="SICODI: arquitectura, construcción civil y diseño de interiores en México. Asesoría y obra en un solo equipo, de la idea a la entrega. Cotiza por WhatsApp.">
-<meta name="theme-color" content="#F6F4EF">
+<meta name="theme-color" content="#F3F4F5">
 <link rel="canonical" href="https://sicodi.mx/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="SICODI | Arquitectura, construcción y diseño de interiores">
 <meta name="twitter:description" content="Del plano a la obra, sin perderte en el camino. Cotiza tu proyecto por WhatsApp.">
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=75">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,8 86,29 50,50 14,29' fill='%232B4BFF'/%3E%3Cpolygon points='14,29 50,50 50,92 14,71' fill='%230B1424'/%3E%3Cpolygon points='50,50 86,29 86,71 50,92' fill='%23FF5A1F'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,8 86,29 50,50 14,29' fill='%23B5E021'/%3E%3Cpolygon points='14,29 50,50 50,92 14,71' fill='%230A1A3F'/%3E%3Cpolygon points='50,50 86,29 86,71 50,92' fill='%23AEB6C3'/%3E%3C/svg%3E">
 
 <script>
 /* Estados ocultos solo existen con JS. Si script.js no arranca, un respaldo lo muestra todo. */
@@ -40,6 +40,7 @@ setTimeout(function () {
   "name": "SICODI",
   "url": "https://sicodi.mx",
   "telephone": "+525531972896",
+  "slogan": "Soluciones integrales para la construcción y el diseño.",
   "description": "Despacho de arquitectura, construcción civil y diseño de interiores en México. Asesoría, diseño, obra e interiores en un solo equipo.",
   "areaServed": { "@type": "Country", "name": "MX" },
   "knowsAbout": ["Asesoría de proyecto", "Diseño arquitectónico", "Construcción civil", "Diseño de interiores"]
@@ -62,6 +63,31 @@ setTimeout(function () {
 
 <!-- Símbolos SVG reutilizables: caras del isotipo y WhatsApp -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <!-- Logotipo: la C y la O se enlazan formando un infinito -->
+  <symbol id="sicodi" overflow="visible">
+    <g fill="none" stroke-linejoin="round">
+      <g style="stroke:var(--plata)" stroke-width="23">
+        <path d="M46 21C41 13 34 10 27 10C16 10 8 17 8 28C8 40 18 45 28 49C40 54 49 59 49 71C49 83 40 90 28 90C19 90 11 86 6 78" stroke-linecap="square"/>
+        <path d="M76 -1V101M356 -1V101"/>
+        <path d="M181.3 31.2A40 40 0 1 0 181.3 68.8"/>
+        <circle cx="206" cy="50" r="40"/>
+        <path d="M276 10H288C312 10 328 27 328 50S312 90 288 90H276Z"/>
+      </g>
+      <g style="stroke:var(--lg-a, var(--lima))" stroke-width="16">
+        <path d="M46 21C41 13 34 10 27 10C16 10 8 17 8 28C8 40 18 45 28 49C40 54 49 59 49 71C49 83 40 90 28 90C19 90 11 86 6 78" stroke-linecap="square"/>
+        <path d="M76 2V98"/>
+        <path d="M179.9 28.8A40 40 0 1 0 179.9 71.2"/>
+      </g>
+      <g style="stroke:var(--lg-b, var(--tinta))" stroke-width="16">
+        <circle cx="206" cy="50" r="40"/>
+        <path d="M276 10H288C312 10 328 27 328 50S312 90 288 90H276Z"/>
+        <path d="M356 2V98"/>
+      </g>
+      <!-- la punta superior de la C pasa por encima de la O: enlace -->
+      <path d="M164.8 14.7A40 40 0 0 1 181.3 31.2" style="stroke:var(--plata)" stroke-width="23"/>
+      <path d="M159.7 12.4A40 40 0 0 1 179.9 28.8" style="stroke:var(--lg-a, var(--lima))" stroke-width="16"/>
+    </g>
+  </symbol>
   <symbol id="f-top" viewBox="0 0 100 100"><polygon points="50,8 86,29 50,50 14,29"/></symbol>
   <symbol id="f-left" viewBox="0 0 100 100"><polygon points="14,29 50,50 50,92 14,71"/></symbol>
   <symbol id="f-right" viewBox="0 0 100 100"><polygon points="50,50 86,29 86,71 50,92"/></symbol>
@@ -91,8 +117,7 @@ setTimeout(function () {
 <!-- HEADER -->
 <header class="header" id="header">
   <a class="logo" href="#inicio" aria-label="SICODI, ir al inicio">
-    <svg class="iso" viewBox="0 0 100 100" aria-hidden="true"><use href="#f-top" class="f-t"/><use href="#f-left" class="f-l"/><use href="#f-right" class="f-r"/></svg>
-    <span>SICODI</span>
+    <svg class="wordmark" viewBox="-6 -6 372 112" aria-hidden="true"><use href="#sicodi"/></svg>
   </a>
   <nav class="nav" aria-label="Principal">
     <a href="#nosotros">Nosotros</a>
@@ -200,12 +225,12 @@ setTimeout(function () {
     </div>
     <div class="sin__track" data-scrub="pin">
       <div class="sin__sticky">
-        <div class="sin__box" role="img" aria-label="Tres bloques, azul, oscuro y naranja, que se acercan hasta encajar en un solo cubo con el nombre SICODI">
+        <div class="sin__box" role="img" aria-label="Tres bloques, verde limón, azul marino y plata, que se acercan hasta encajar en un solo cubo con el nombre SICODI, soluciones integrales para la construcción y el diseño">
           <span class="sin__grid-bg" aria-hidden="true"></span>
           <div class="sin__piece sin__piece--t"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#f-top" class="f-t"/></svg><em class="lab lab--t">ASESORÍA</em></div>
           <div class="sin__piece sin__piece--l"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#f-left" class="f-l"/></svg><em class="lab lab--l">OBRA</em></div>
           <div class="sin__piece sin__piece--r"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#f-right" class="f-r"/></svg><em class="lab lab--r">INTERIORES</em></div>
-          <strong class="sin__name" aria-hidden="true">SICODI</strong>
+          <div class="sin__name" aria-hidden="true"><svg class="wordmark" viewBox="-6 -6 372 112"><use href="#sicodi"/></svg><small>Soluciones integrales para la construcción y el diseño.</small></div>
         </div>
       </div>
     </div>
@@ -498,9 +523,9 @@ setTimeout(function () {
   <div class="wrap footer__top">
     <div>
       <a class="logo" href="#inicio" aria-label="SICODI, volver al inicio">
-        <svg class="iso" viewBox="0 0 100 100" aria-hidden="true"><use href="#f-top" class="f-t"/><use href="#f-left" class="f-l"/><use href="#f-right" class="f-r"/></svg>
-        <span>SICODI</span>
+        <svg class="wordmark" viewBox="-6 -6 372 112" aria-hidden="true"><use href="#sicodi"/></svg>
       </a>
+      <p class="footer__sig">Soluciones integrales para la construcción y el diseño.</p>
       <p class="footer__line">Arquitectura, construcción civil e interiores en México.</p>
     </div>
     <nav aria-label="Pie de página" class="footer__nav">
@@ -513,7 +538,7 @@ setTimeout(function () {
     </nav>
     <a class="btn btn--ghost btn--sm" href="#inicio" id="to-top">Volver arriba <span aria-hidden="true">↑</span></a>
   </div>
-  <div class="footer__word" data-reveal aria-hidden="true"><span style="--i:0">S</span><span style="--i:1">I</span><span style="--i:2">C</span><span style="--i:3">O</span><span style="--i:4">D</span><span style="--i:5">I</span></div>
+  <div class="footer__word" data-reveal aria-hidden="true"><svg class="wordmark" viewBox="-6 -6 372 112"><use href="#sicodi"/></svg></div>
   <p class="footer__copy wrap">© 2026 SICODI. Todos los derechos reservados.</p>
 </footer>
 

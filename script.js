@@ -309,7 +309,7 @@
       var phase = (t % 2.6) / 2.6;
       var rt = (t % 6) / 6, rr = rt * N * 1.15, rAmp = Math.sin(rt * Math.PI);
       var c = (N - 1) / 2;
-      var line = 'rgba(11,20,36,.55)';
+      var line = 'rgba(10,26,63,.55)';
       for (var s = 0; s <= 2 * N - 2; s++) {
         for (var i = Math.max(0, s - N + 1); i <= Math.min(N - 1, s); i++) {
           var j = s - i, idx = i * N + j;
@@ -328,16 +328,16 @@
           var h = (14 + wave * 90) * hs * boost[idx] + hov[idx] * 34 * hs + ring;
           var top = y - h, hS = S * 0.5;
           var gAmt = clamp((boost[idx] - 1) / 0.7);
-          var cT = gAmt > 0.5 ? '#FF5A1F' : '#FFFFFF';
-          var cL = gAmt > 0.5 ? '#E0480F' : '#DDE4FF';
-          var cR = gAmt > 0.5 ? '#C23B0A' : '#BFCBFF';
+          var cT = gAmt > 0.5 ? '#FFFFFF' : '#B5E021';
+          var cL = gAmt > 0.5 ? '#D5DAE2' : '#1F3C88';
+          var cR = gAmt > 0.5 ? '#AEB6C3' : '#C3C9D3';
           poly([x - S, top, x, top + hS, x, y + hS, x - S, y], cL, line);
           poly([x, top + hS, x + S, top, x + S, y, x, y + hS], cR, line);
           poly([x, top - hS, x + S, top, x, top + hS, x - S, top], cT, line);
           if (isG) {
             ctx.beginPath();
             ctx.ellipse(x, y, S * (0.6 + phase * 2.2), S * (0.6 + phase * 2.2) * 0.5, 0, 0, Math.PI * 2);
-            ctx.strokeStyle = 'rgba(255,90,31,' + (1 - phase).toFixed(2) + ')';
+            ctx.strokeStyle = 'rgba(31,60,136,' + (1 - phase).toFixed(2) + ')';
             ctx.lineWidth = 2; ctx.stroke();
           }
         }
@@ -388,7 +388,7 @@
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (!pts.length) {
         for (var i = 0; i < 40; i++) {
-          pts.push({ x: Math.random() * W, y: Math.random() * H, r: 1.2 + Math.random() * 2.2, v: 0.15 + Math.random() * 0.45, c: i % 2 ? '255,90,31' : '157,176,255', ph: Math.random() * 6.28 });
+          pts.push({ x: Math.random() * W, y: Math.random() * H, r: 1.2 + Math.random() * 2.2, v: 0.15 + Math.random() * 0.45, c: i % 2 ? '181,224,33' : '188,198,216', ph: Math.random() * 6.28 });
         }
       }
       frame(0);

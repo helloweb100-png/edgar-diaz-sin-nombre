@@ -283,6 +283,12 @@ html:not(.js) .checks svg * { stroke-dashoffset: 0; }
 .serv-card__cta .iso { width: 56px; height: 56px; }
 .serv-card__cta .f-t { fill: var(--tinta); } .serv-card__cta .f-l { fill: var(--papel); } .serv-card__cta .f-r { fill: var(--tinta); }
 .serv-card--cta p { color: var(--tinta); }
+/* Lista numerada de servicios (debajo de las tarjetas) */
+.serv-list { background: var(--sup); padding: 0 0 clamp(60px, 9vw, 120px); }
+.serv-list__t { margin-bottom: 24px; }
+.serv-list__ol { display: grid; gap: 12px; counter-reset: sl; }
+.serv-list__ol li { counter-increment: sl; display: flex; align-items: center; gap: 16px; background: #fff; border: 1px solid var(--linea); border-radius: 14px; padding: 18px 20px; font: 800 1.1rem/1.2 var(--f-tit); letter-spacing: -.01em; }
+.serv-list__ol li::before { content: counter(sl, decimal-leading-zero); flex: none; font: 500 .85rem/1 var(--f-mono); letter-spacing: .12em; color: var(--azul); }
 
 /* ---------- S5 Proceso ---------- */
 .proc { position: relative; background: var(--tinta); color: var(--papel); padding: clamp(80px, 11vw, 150px) 0 clamp(60px, 8vw, 100px); }
@@ -482,6 +488,7 @@ html:not(.js) .checks svg * { stroke-dashoffset: 0; }
   .cotas span { position: absolute; right: 8px; transform: translateY(-50%); font: 500 .62rem/1 var(--f-mono); letter-spacing: .14em; color: var(--azul); white-space: nowrap; background: var(--papel); padding: 2px 6px; }
   .serv__track { grid-template-columns: 1fr 1fr; max-width: 1100px; }
   .serv-card--cta { grid-column: 1 / -1; }
+  .serv-list__ol { grid-template-columns: 1fr 1fr; gap: 16px; }
   .step { min-height: 60svh; }
   .bento { grid-template-columns: repeat(12, 1fr); grid-template-rows: repeat(2, 320px); }
   .tile { min-height: 0; }
@@ -519,6 +526,8 @@ html:not(.js) .checks svg * { stroke-dashoffset: 0; }
   .js .serv__bar { display: block; position: absolute; left: var(--gut); right: var(--gut); bottom: 3vh; height: 4px; border-radius: 4px; background: var(--linea); overflow: hidden; }
   .js .serv__bar i { display: block; height: 100%; background: var(--lima); transform-origin: 0 50%; transform: scaleX(var(--p)); }
   .serv:not(.is-pin) .serv__track { }
+  .serv-list { padding-top: clamp(32px, 4vw, 56px); }
+  .serv-list__ol { grid-template-columns: repeat(4, 1fr); }
 }
 
 /* ≥ 1100: escritorio */
